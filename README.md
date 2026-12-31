@@ -18,7 +18,7 @@ Telecommunications engineer by training, software architect by trade and curious
 My website is **[bpaz.dev](https://bpaz.dev)**. It looks like a normal blog until you press one button. Then you are walking around a tiny Galicia in 3D, with the hour and the weather it has right now.
 
 <a href="https://bpaz.dev/en/making">
-  <img alt="Trailer of bpaz.dev: a drawing becomes a coloured country, a whale says goodbye, the night falls and four bikes cross the full moon behind a magpie" src="https://raw.githubusercontent.com/borjapazr/bpaz.dev/main/docs/media/trailer-preview.webp">
+  <img alt="Trailer of bpaz.dev: a drawing becomes a coloured country, a whale says goodbye, the night falls and four bikes cross the full moon behind a magpie" src="https://raw.githubusercontent.com/borjapazr/bpaz.dev/main/docs/media/trailer-preview.webp" width="100%">
 </a>
 
 <p align="center"><sub>🎬 Yes, it has a trailer. <a href="https://bpaz.dev/en/making">Watch it with the sound on</a>.</sub></p>
